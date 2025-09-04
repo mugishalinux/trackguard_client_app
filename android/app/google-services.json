@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "7963676994",
+    "project_id": "trackguardclientapp",
+    "storage_bucket": "trackguardclientapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:7963676994:android:88227e3276e841744338db",
+        "android_client_info": {
+          "package_name": "com.example.trackguard_client_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcy7-k17JbFB8obbXyrNyyEiuYYuSnVYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
